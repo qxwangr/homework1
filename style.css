@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0 0;
+}
+
+.headernav {
+    display: flex;
+    flex-direction: row;
+    gap: 44px;
+
+    a {
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-size: 24px;
+        ine-height: 100%;
+        letter-spacing: 5%;
+        color: black;
+    }
+}
+
+.search {
+    position: relative;
+    width: 414px;
+
+    input {
+        border: 1px solid #00000033;
+        width: 100%;
+        padding: 16px 28px;
+        border-radius: 30px;
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: Italic;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 5%;
+    }
+
+    svg {
+        position: absolute;
+        top: 11px;
+        right: 17px;
+    }
+}
