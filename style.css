@@ -109,7 +109,7 @@ header > a {
         font-weight: 700;
         font-style: Bold;
         font-size: 123px;
-        line-height: 120%;
+        line-height: 100%;
         letter-spacing: 5%;
         color: var(--main2);
     }
@@ -138,6 +138,12 @@ header > a {
         line-height: 100%;
         letter-spacing: 5%;
     }
+}
+
+.inlineh1 {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 15px;
 }
 
 .choice {
